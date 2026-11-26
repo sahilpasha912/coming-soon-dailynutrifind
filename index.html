@@ -1,16 +1,33 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-    <title>Coming Soon</title>
-
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <title>Coming Soon</title>
+
+    <!-- Google Tag Manager -->
+    <script>
+    (function(w,d,s,l,i){
+        w[l]=w[l]||[];
+        w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});
+        var f=d.getElementsByTagName(s)[0],
+            j=d.createElement(s),
+            dl=l!='dataLayer'?'&l='+l:'';
+        j.async=true;
+        j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+        f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-5HLH2KJX');
+    </script>
+    <!-- End Google Tag Manager -->
+
     <style>
+
         * {
             box-sizing: border-box;
         }
-
 
         body {
             margin: 0;
@@ -24,13 +41,11 @@
             padding: 20px;
         }
 
-
         .container {
             width: 100%;
             max-width: 450px;
             padding: 20px;
         }
-
 
         img {
             width: min(250px, 70vw);
@@ -39,20 +54,17 @@
             object-fit: cover;
         }
 
-
         h1 {
             font-size: clamp(30px, 8vw, 42px);
             margin: 25px 0 10px;
             color: #222;
         }
 
-
         p {
             font-size: clamp(15px, 4vw, 18px);
             color: #666;
             line-height: 1.5;
         }
-
 
         .launch-text {
             margin-top: 25px;
@@ -61,55 +73,38 @@
             font-weight: bold;
         }
 
-
         .timer {
-
             display: flex;
             justify-content: center;
             gap: 10px;
             margin: 25px 0;
             flex-wrap: wrap;
-
         }
 
-
         .time-box {
-
             background: #222;
             color: white;
             padding: 12px;
             border-radius: 12px;
             width: 75px;
-
         }
 
-
         .time-box span {
-
             display: block;
             font-size: 28px;
             font-weight: bold;
-
         }
-
 
         .time-box small {
-
             font-size: 12px;
             color: #ddd;
-
         }
-
 
         .social {
-
             margin-top: 35px;
-
         }
 
-
         .social a {
-
             display: inline-flex;
             justify-content: center;
             align-items: center;
@@ -121,209 +116,169 @@
             text-decoration: none;
             font-size: 22px;
             transition: .3s;
-
         }
-
 
         .social a:hover {
-
             transform: scale(1.1);
-
         }
-
 
         .twitter {
             background: #000;
         }
 
-
         .facebook {
             background: #1877F2;
         }
-
 
         .instagram {
             background: #E4405F;
         }
 
-
         .youtube {
             background: #FF0000;
         }
 
-
         .contact {
-
             margin-top: 30px;
             font-size: 16px;
             color: #555;
             word-break: break-word;
-
         }
 
-
         .contact a {
-
             color: #222;
             font-weight: bold;
             text-decoration: none;
-
         }
-
 
         .contact a:hover {
-
             color: #007bff;
-
         }
-
-
 
         @media(max-width:480px) {
 
-
             .container {
-
                 padding: 10px;
-
             }
-
 
             .time-box {
-
                 width: 65px;
                 padding: 10px;
-
             }
-
 
             .time-box span {
-
                 font-size: 22px;
-
             }
 
-
             .social a {
-
                 width: 40px;
                 height: 40px;
                 font-size: 20px;
-
             }
-
         }
-
-
 
         @media(max-width:320px) {
 
-
             .timer {
-
                 flex-direction: column;
                 align-items: center;
-
             }
-
 
             .time-box {
-
                 width: 100px;
-
             }
-
         }
+
     </style>
 
 </head>
 
-
 <body>
+
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+        <iframe
+            src="https://www.googletagmanager.com/ns.html?id=GTM-5HLH2KJX"
+            height="0"
+            width="0"
+            style="display:none;visibility:hidden">
+        </iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
 
 
     <div class="container">
 
-
         <img src="logo.png" alt="App Icon">
-
 
         <h1>
             Coming Soon 🚀
         </h1>
-
 
         <p>
             We are building something amazing.<br>
             Stay tuned!
         </p>
 
-
         <div class="launch-text">
             Our app launches in:
         </div>
 
-
-
         <div class="timer">
-
 
             <div class="time-box">
                 <span id="days">00</span>
                 <small>Days</small>
             </div>
 
-
             <div class="time-box">
                 <span id="hours">00</span>
                 <small>Hours</small>
             </div>
-
 
             <div class="time-box">
                 <span id="minutes">00</span>
                 <small>Minutes</small>
             </div>
 
-
             <div class="time-box">
                 <span id="seconds">00</span>
                 <small>Seconds</small>
             </div>
 
-
         </div>
-
-
-
 
         <div class="social">
 
-
-            <a class="twitter" href="https://twitter.com" target="_blank">
+            <a class="twitter"
+               href="https://twitter.com"
+               target="_blank"
+               rel="noopener noreferrer">
                 𝕏
             </a>
 
-
-            <a class="facebook" href="https://facebook.com" target="_blank">
+            <a class="facebook"
+               href="https://facebook.com"
+               target="_blank"
+               rel="noopener noreferrer">
                 f
             </a>
 
-
-            <a class="instagram" href="https://instagram.com" target="_blank">
+            <a class="instagram"
+               href="https://instagram.com"
+               target="_blank"
+               rel="noopener noreferrer">
                 ◎
             </a>
 
-
-            <a class="youtube" href="https://youtube.com" target="_blank">
+            <a class="youtube"
+               href="https://youtube.com"
+               target="_blank"
+               rel="noopener noreferrer">
                 ▶
             </a>
 
-
         </div>
-
-
-
 
         <div class="contact">
 
@@ -336,30 +291,18 @@
 
         </div>
 
-
-
     </div>
-
-
-
 
 
     <script>
 
-
         // Set launch date here
         const launchDate = new Date("2027-02-15T00:00:00").getTime();
 
-
-
         const timer = setInterval(function () {
 
-
             const now = new Date().getTime();
-
             const distance = launchDate - now;
-
-
 
             if (distance < 0) {
 
@@ -369,58 +312,42 @@
                     "🚀 App is Live!";
 
                 return;
-
             }
-
-
 
             const days = Math.floor(
                 distance / (1000 * 60 * 60 * 24)
             );
-
 
             const hours = Math.floor(
                 (distance % (1000 * 60 * 60 * 24)) /
                 (1000 * 60 * 60)
             );
 
-
             const minutes = Math.floor(
                 (distance % (1000 * 60 * 60)) /
                 (1000 * 60)
             );
-
 
             const seconds = Math.floor(
                 (distance % (1000 * 60)) /
                 1000
             );
 
-
-
             document.getElementById("days").innerHTML =
                 String(days).padStart(2, "0");
-
 
             document.getElementById("hours").innerHTML =
                 String(hours).padStart(2, "0");
 
-
             document.getElementById("minutes").innerHTML =
                 String(minutes).padStart(2, "0");
-
 
             document.getElementById("seconds").innerHTML =
                 String(seconds).padStart(2, "0");
 
-
-
         }, 1000);
 
-
-
     </script>
-
 
 </body>
 
