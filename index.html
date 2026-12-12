@@ -8,21 +8,6 @@
 
     <title>Coming Soon</title>
 
-    <!-- Google Tag Manager -->
-    <script>
-    (function(w,d,s,l,i){
-        w[l]=w[l]||[];
-        w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});
-        var f=d.getElementsByTagName(s)[0],
-            j=d.createElement(s),
-            dl=l!='dataLayer'?'&l='+l:'';
-        j.async=true;
-        j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
-        f.parentNode.insertBefore(j,f);
-    })(window,document,'script','dataLayer','GTM-5HLH2KJX');
-    </script>
-    <!-- End Google Tag Manager -->
-
     <style>
 
         * {
@@ -195,18 +180,6 @@
 
 <body>
 
-    <!-- Google Tag Manager (noscript) -->
-    <noscript>
-        <iframe
-            src="https://www.googletagmanager.com/ns.html?id=GTM-5HLH2KJX"
-            height="0"
-            width="0"
-            style="display:none;visibility:hidden">
-        </iframe>
-    </noscript>
-    <!-- End Google Tag Manager (noscript) -->
-
-
     <div class="container">
 
         <img src="logo.png" alt="App Icon">
@@ -293,6 +266,40 @@
 
     </div>
 
+    <!-- Firebase Initialization and Analytics -->
+
+    <script type="module">
+
+        // Import Firebase SDK
+        import { initializeApp } from
+            "https://www.gstatic.com/firebasejs/12.0.0/firebase-app.js";
+
+        import { getAnalytics } from
+            "https://www.gstatic.com/firebasejs/12.0.0/firebase-analytics.js";
+
+        // Firebase Configuration
+        const firebaseConfig = {
+            apiKey: "AIzaSyB9crJuLaNxXp8XMqV2gTg6hjx21b4rpsM",
+            authDomain: "dailynutrifind-dev.firebaseapp.com",
+            projectId: "dailynutrifind-dev",
+            storageBucket: "dailynutrifind-dev.firebasestorage.app",
+            messagingSenderId: "425609367363",
+            appId: "1:425609367363:web:9dfee3206e67958d2429f6",
+            measurementId: "G-M09F16CLNW"
+        };
+
+        // Initialize Firebase
+        const app = initializeApp(firebaseConfig);
+
+        // Initialize Firebase Analytics
+        const analytics = getAnalytics(app);
+
+        console.log("Firebase initialized successfully!");
+
+    </script>
+
+
+    <!-- Countdown Timer -->
 
     <script>
 
